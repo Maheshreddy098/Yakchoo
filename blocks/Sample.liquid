@@ -5,7 +5,6 @@
   assign sku = selected_variant.sku
 -%}
 
-{% liquid
   if block_settings.type_preset == 'rte' or block_settings.type_preset == 'paragraph'
     assign is_rte = true
   endif
